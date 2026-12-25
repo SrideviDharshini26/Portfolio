@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sridevi Dharshini portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap">
+<style>
+/* one column: hero with demand chart, results, projects, experience, toolbox, contact */
+:root{--bg:#eef2f6;--card:#fff;--fg:#14213d;--mute:#53607a;--line:#cdd6e2;--accent:#0b7a75;
+--head:'Space Grotesk',system-ui,sans-serif;--body:Inter,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1626;--card:#162136;--fg:#e8eef8;--mute:#9dabc4;--line:#2b3954;--accent:#45c4b8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1626;--card:#162136;--fg:#e8eef8;--mute:#9dabc4;--line:#2b3954;--accent:#45c4b8;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body)}
+main{max-width:860px;margin:auto;padding-block:48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--head);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,7vw,3.8rem)}h2{font-size:1.6rem;margin:64px 0 20px}h3{font-size:1.15rem}
+.lead{font-size:1.2rem;max-width:36em}.role,.meta,.tech,.cap,dt{color:var(--mute)}.meta,.tech,.cap{font-size:.85rem;margin:4px 0}
+svg{width:100%;height:auto;margin-top:28px}.bar{fill:var(--fg);opacity:.35}.axis{stroke:var(--line)}
+.fc{fill:none;stroke:var(--accent);stroke-width:4;stroke-dasharray:9 6;stroke-linejoin:round}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.m,article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}.m p{margin:0 0 8px;font-weight:600}
+.row{display:grid;grid-template-columns:52px 1fr 44px;gap:10px;align-items:center;font-size:.85rem}
+.row i{display:block;height:10px;background:var(--mute);opacity:.55}.row.now i{background:var(--accent);opacity:1}.row div{min-width:0}
+.stack{display:grid;gap:16px}.tech{color:var(--accent);font-weight:600}
+dl{display:grid;grid-template-columns:140px 1fr;gap:10px 16px}dt{font-weight:600}dd{margin:0}
+@media(max-width:520px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
+button{font:inherit;color:var(--card);background:var(--accent);border:0;border-radius:6px;padding:8px 16px;cursor:pointer;margin-left:8px}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<main>
+<header><p class="role">AI/ML Engineer · Tamil Nadu, India</p><h1>Sridevi Dharshini K.</h1>
+<p class="lead">I build forecasting models and LLM systems that help supply-chain teams plan better and ask their data questions in plain English.</p>
+<svg viewBox="0 0 800 180" role="img" aria-label="Illustrative demand history followed by a forecast"><rect x="4.0" y="146.0" width="12" height="24.0" class="bar"/><rect x="35.2" y="170.0" width="12" height="0.0" class="bar"/><rect x="66.4" y="170.0" width="12" height="0.0" class="bar"/><rect x="97.6" y="128.0" width="12" height="42.0" class="bar"/><rect x="128.8" y="152.0" width="12" height="18.0" class="bar"/><rect x="160.0" y="170.0" width="12" height="0.0" class="bar"/><rect x="191.2" y="116.0" width="12" height="54.0" class="bar"/><rect x="222.4" y="134.0" width="12" height="36.0" class="bar"/><rect x="253.6" y="170.0" width="12" height="0.0" class="bar"/><rect x="284.8" y="122.0" width="12" height="48.0" class="bar"/><rect x="316.0" y="104.0" width="12" height="66.0" class="bar"/><rect x="347.2" y="128.0" width="12" height="42.0" class="bar"/><rect x="378.4" y="170.0" width="12" height="0.0" class="bar"/><rect x="409.6" y="92.0" width="12" height="78.0" class="bar"/><rect x="440.8" y="110.0" width="12" height="60.0" class="bar"/><rect x="472.0" y="86.0" width="12" height="84.0" class="bar"/><rect x="503.2" y="116.0" width="12" height="54.0" class="bar"/><rect x="534.4" y="74.0" width="12" height="96.0" class="bar"/><rect x="565.6" y="92.0" width="12" height="78.0" class="bar"/><rect x="596.8" y="62.0" width="12" height="108.0" class="bar"/><line x1="0" x2="800" y1="170" y2="170" class="axis"/><polyline points="602.8,62.0 634.0,68.0 665.2,56.0 696.4,62.0 727.6,44.0 758.8,50.0 790.0,32.0" class="fc"/></svg><p class="cap">Illustration: uneven past demand (bars) and a forecast (dashed line).</p></header>
+<h2>Results at Hiview</h2><div class="grid"><div class="m"><p>Forecast accuracy (approx.)</p><div class="row"><span>Before</span><i style="width:62%"></i><b>62%</b></div><div class="row now"><span>After</span><i style="width:73%"></i><b>73%</b></div></div><div class="m"><p>Customer-level accuracy (approx.)</p><div class="row"><span>Before</span><i style="width:24%"></i><b>24%</b></div><div class="row now"><span>After</span><i style="width:37%"></i><b>37%</b></div></div></div>
+<h2>Projects</h2><div class="stack">
+<article><h3>Demand forecasting and production planning</h3><p class="meta">Hiview · Oct 2025 to present</p><p>Built feature engineering and cross-validation, fixed systematic forecasting bugs, and added an AI assistant so planners can question the forecasts instead of reading static reports.</p><p class="tech">Python · Scikit-learn · Machine learning</p></article>
+<article><h3>NL-to-SQL query engine</h3><p class="meta">Hiview · Oct 2025 to present</p><p>One reusable component: any module sends a plain-language question and its table details, and gets SQL generated, run and returned to the screen.</p><p class="tech">Python · LLMs · FastAPI · SQL</p></article>
+<article><h3>Gen AI layer for supply chain software</h3><p class="meta">Cloud Supply Chain Solutions · Jun 2024 to Oct 2025</p><p>Took the platform from simple LLM orchestration to an agentic system that acts through internal tools, with intent classification and semantic checks to filter unreliable answers.</p><p class="tech">OpenAI · Gemini · Google ADK · React</p></article>
+</div>
+<h2>Experience</h2><dl>
+<dt>Oct 2025 – now</dt><dd><b>AI/ML Engineer</b>, Hiview</dd>
+<dt>Jun 2024 – Oct 2025</dt><dd><b>Associate Software Developer</b>, Cloud Supply Chain Solutions. Gen AI pipelines, FastAPI services and React front-ends.</dd>
+<dt>Jan – Jun 2024</dt><dd><b>Intern Developer</b>, Cloud Supply Chain Solutions. React and Redux components.</dd>
+<dt>2020 – 2024</dt><dd><b>B.Tech, Artificial Intelligence and Data Science</b>, Kamaraj College of Engineering and Technology. CGPA 8.5.</dd></dl>
+<h2>Toolbox</h2><dl>
+<dt>AI and ML</dt><dd>LLMs, RAG, ChromaDB, Agentic AI, Google ADK, LangChain, LangGraph, prompt engineering, Scikit-learn, TensorFlow, CNNs, NLP, Transformers</dd>
+<dt>Languages</dt><dd>Python, JavaScript, TypeScript, Java, HTML, CSS, SCSS</dd>
+<dt>Frameworks</dt><dd>FastAPI, REST, React, Redux Toolkit, Micro-Frontend</dd>
+<dt>Dev tools</dt><dd>Git, VS Code, IntelliJ, Postman</dd></dl>
+<h2>Get in touch</h2><p><span id="em">sridevisd2623@gmail.com</span><button id="cp">Copy email</button></p>
+<p>LinkedIn: <a style="color:var(--accent);overflow-wrap:anywhere" href="https://www.linkedin.com/in/sridevi-dharshini-k/">linkedin.com/in/sridevi-dharshini-k</a></p>
+</main>
+<script>cp.onclick=()=>{const s=()=>getSelection().selectAllChildren(em);navigator.clipboard?navigator.clipboard.writeText(em.textContent).then(()=>cp.textContent='Copied',s):s()}</script>
+</body>
+</html>
